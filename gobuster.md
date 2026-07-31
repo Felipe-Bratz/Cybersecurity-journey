@@ -49,5 +49,7 @@ gobuster vhost --help
 
 ## Example Workflow (THM-style)
 gobuster dir -u http://10.66.146.22 -w /usr/share/wordlists/dirb/common.txt
+
 gobuster dns -d offensivetools.thm -w /usr/share/wordlists/SecLists/Discovery/DNS/subdomains-top1million-5000.txt -r 10.66.146.22
+
 gobuster vhost -u http://10.66.146.22 -w /usr/share/wordlists/SecLists/Discovery/DNS/subdomains-top1million-5000.txt --domain offensivetools.thm --append-domain --exclude-length 250-320
